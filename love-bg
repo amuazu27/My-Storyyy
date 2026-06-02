@@ -1,0 +1,23 @@
+
+with open('/mnt/agents/output/mubaraka-website/index.html', 'w', encoding='utf-8') as f:
+    f.write(html)
+
+with open('/mnt/agents/output/mubaraka-website/style.css', 'w', encoding='utf-8') as f:
+    f.write(css)
+
+with open('/mnt/agents/output/mubaraka-website/script.js', 'w', encoding='utf-8') as f:
+    f.write(js)
+
+# Verify the love background image exists
+import os
+img_path = '/mnt/agents/output/mubaraka-website/love-bg.png'
+print(f"love-bg.png exists: {os.path.exists(img_path)}")
+if os.path.exists(img_path):
+    print(f"Size: {os.path.getsize(img_path)} bytes")
+
+print("\n✅ All files saved successfully!")
+print("\nYour folder should now have:")
+print("  - index.html")
+print("  - style.css") 
+print("  - script.js")
+print("  - love-bg.png  (the romantic background)")

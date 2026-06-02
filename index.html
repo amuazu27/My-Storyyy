@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="My Story With Mubaraka - A digital memory book of memories, lessons, and personal growth.">
+    <title>My Story With Mubaraka</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="scroll-progress" id="scrollProgress"></div>
+    <canvas class="particles-canvas" id="particlesCanvas"></canvas>
+
+    <nav class="navbar" id="navbar">
+        <div class="nav-brand"><span class="nav-brand-icon">✦</span><span>My Story</span></div>
+        <div class="nav-links" id="navLinks">
+            <a href="#hero" class="nav-link">Home</a>
+            <a href="#about-me" class="nav-link">About Me</a>
+            <a href="#about-mubaraka" class="nav-link">About Mubaraka</a>
+            <a href="#our-story" class="nav-link">Our Story</a>
+            <a href="#message" class="nav-link">Message</a>
+            <a href="#misunderstanding" class="nav-link">Misunderstanding</a>
+            <a href="#meeting" class="nav-link">Meeting Again</a>
+            <a href="#lessons" class="nav-link">Lessons</a>
+            <a href="#why" class="nav-link">Purpose</a>
+        </div>
+        <div class="nav-controls">
+            <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode"><span class="theme-icon" id="themeIcon">🌙</span></button>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation"><span></span><span></span><span></span></button>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero" id="hero">
+        <div class="hero-love-bg"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-particles" id="heroParticles"></div>
+        <div class="hero-content">
+            <div class="hero-badge">✦ A Digital Memory Book ✦</div>
+            <h1 class="hero-title">
+                <span class="typing-text" id="typingText"></span><span class="typing-cursor" id="typingCursor">|</span>
+            </h1>
+            <p class="hero-subtitle">A collection of memories, lessons, and moments that became part of my journey.</p>
+            <div class="hero-buttons">
+                <a href="#our-story" class="btn btn-primary"><span class="btn-icon">📖</span><span>Read Our Story</span></a>
+                <a href="#lessons" class="btn btn-secondary"><span class="btn-icon">✨</span><span>Explore Lessons</span></a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+            <span>Scroll to explore</span>
+        </div>
+    </section>
+
+    <!-- ABOUT ME -->
+    <section class="section" id="about-me">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Chapter One</span>
+                <h2 class="section-title">Before Our Story Began</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="about-layout">
+                <div class="story-block">
+                    <div class="story-number">01</div>
+                    <div class="story-content">
+                        <p>Before Mubaraka became part of my story, I spent most of my time focused on my future. I preferred working quietly toward my goals, improving my skills, and planning the life I wanted to build.</p>
+                    </div>
+                </div>
+                <div class="story-block">
+                    <div class="story-number">02</div>
+                    <div class="story-content">
+                        <p>I had never truly fallen in love before. During my secondary school days, there was a girl I liked, but I never found the courage to tell her. Even when she showed interest and we became friends, I remained the same person who found it easier to keep feelings to himself.</p>
+                    </div>
+                </div>
+                <div class="story-block highlight-block">
+                    <div class="story-number accent">03</div>
+                    <div class="story-content">
+                        <p>My dreams are clear. I want to complete my studies, build a successful career, continue growing as a programmer, work in the healthcare sector, and eventually build my own business. Every line of code I write and every step I take is part of building that future.</p>
+                    </div>
+                </div>
+                <div class="story-block">
+                    <div class="story-number">04</div>
+                    <div class="story-content">
+                        <p>Programming became one of the things I enjoy most. I can spend hours creating projects, solving problems, and learning new skills without noticing how much time has passed. It is one of the reasons I believe the future can be brighter than today.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="skills-row">
+                <div class="skill-pill"><span class="skill-dot" style="background:#4a90d9"></span>Building Dreams</div>
+                <div class="skill-pill"><span class="skill-dot" style="background:#5cb85c"></span>Clear Vision</div>
+                <div class="skill-pill"><span class="skill-dot" style="background:#9b59b6"></span>Passion for Code</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT MUBARAKA -->
+    <section class="section section-alt" id="about-mubaraka">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Chapter Two</span>
+                <h2 class="section-title">What Made You Different</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="mubaraka-intro">
+                <p class="lead-text">The first thing I noticed about Mubaraka was how comfortable she seemed in her own space.</p>
+                <p>While many people enjoyed being at the center of attention, she often preferred quieter moments. She spoke less than most people around her, but when she was with her sisters, she laughed more, talked freely, and showed a different side of herself.</p>
+                <p>What attracted me most was her character.</p>
+            </div>
+            <div class="traits-grid">
+                <div class="trait-box">
+                    <div class="trait-ornament">01</div>
+                    <div class="trait-icon-ring"><span>🌿</span></div>
+                    <h3>Comfortable in Her Space</h3>
+                    <p>She seemed at peace with herself, not needing the spotlight to feel seen.</p>
+                </div>
+                <div class="trait-box">
+                    <div class="trait-ornament">02</div>
+                    <div class="trait-icon-ring"><span>🤝</span></div>
+                    <h3>Respectful</h3>
+                    <p>She treated everyone with dignity and kindness.</p>
+                </div>
+                <div class="trait-box">
+                    <div class="trait-ornament">03</div>
+                    <div class="trait-icon-ring"><span>🌊</span></div>
+                    <h3>Calm</h3>
+                    <p>Even in difficult moments, she carried herself with grace.</p>
+                </div>
+                <div class="trait-box">
+                    <div class="trait-ornament">04</div>
+                    <div class="trait-icon-ring"><span>💫</span></div>
+                    <h3>Genuine</h3>
+                    <p>With her sisters, she laughed freely and showed her true self.</p>
+                </div>
+            </div>
+            <div class="character-callout">
+                <div class="callout-line"></div>
+                <div class="callout-items">
+                    <span class="callout-item">She was respectful.</span>
+                    <span class="callout-item">She was calm.</span>
+                    <span class="callout-item">She treated people well.</span>
+                </div>
+                <div class="callout-line"></div>
+            </div>
+            <p class="closing-text">Even during difficult moments, she carried herself with dignity.</p>
+            <blockquote class="highlight-quote">It wasn't one single event that made her special to me. It was the collection of small things that slowly earned my respect and admiration.</blockquote>
+        </div>
+    </section>
+
+    <!-- OUR STORY -->
+    <section class="section" id="our-story">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Chapter Three</span>
+                <h2 class="section-title">Our Story</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="timeline">
+                <div class="timeline-track">
+                    <div class="timeline-progress" id="timelineProgress"></div>
+                </div>
+                <div class="timeline-items">
+                    <div class="tl-node">
+                        <div class="tl-marker"><span class="tl-emoji">🏡</span></div>
+                        <div class="tl-card">
+                            <span class="tl-label">The Beginning</span>
+                            <h3>How We Met</h3>
+                            <p>When her sister posted her picture on her status, her beautiful eyes immediately caught my attention. I asked about her, and her sister gave me her number.</p>
+                        </div>
+                    </div>
+                    <div class="tl-node">
+                        <div class="tl-marker"><span class="tl-emoji">💬</span></div>
+                        <div class="tl-card">
+                            <span class="tl-label">Growing Closer</span>
+                            <h3>Getting to Know Each Other</h3>
+                            <p>We gradually got to know each other better. Conversations became longer, silences became comfortable, and a connection began to form.</p>
+                        </div>
+                    </div>
+                    <div class="tl-node">
+                        <div class="tl-marker"><span class="tl-emoji">☕</span></div>
+                        <div class="tl-card">
+                            <span class="tl-label">Simple Moments</span>
+                            <h3>The Beauty of Ordinary Days</h3>
+                            <p>Some of the best moments were simple moments rather than grand events. A shared laugh, a quiet conversation, just being present with each other.</p>
+                        </div>
+                    </div>
+                    <div class="tl-node">
+                        <div class="tl-marker"><span class="tl-emoji">🚗</span></div>
+                        <div class="tl-card">
+                            <span class="tl-label">A Treasured Memory</span>
+                            <h3>Visiting Aunty Safiya</h3>
+                            <p>One of the memories I treasure most was when we went together to visit Aunty Safiya. It was a simple trip, but it meant a lot to me.</p>
+                        </div>
+                    </div>
+                    <div class="tl-node">
+                        <div class="tl-marker"><span class="tl-emoji">💭</span></div>
+                        <div class="tl-card">
+                            <span class="tl-label">My Struggle</span>
+                            <h3>Words Left Unspoken</h3>
+                            <p>Even though I cared deeply about her, I often struggled to express my feelings and thoughts clearly. I kept much inside, hoping she would understand without me having to say it.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MESSAGE -->
+    <section class="section section-alt" id="message">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">A Memory</span>
+                <h2 class="section-title">A Message I Never Forgot</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="message-stage">
+                <div class="message-frame">
+                    <div class="frame-corner tl"></div>
+                    <div class="frame-corner tr"></div>
+                    <div class="frame-corner bl"></div>
+                    <div class="frame-corner br"></div>
+                    <div class="message-inner">
+                        <div class="quote-symbol">❝</div>
+                        <blockquote>Hey! <br> kamar dae jiya yauma natashi ina kewarka, Har mafarkinka nayi yau saboda yanda nasaka araena inma laifi nayima zuwa yanzu yakamata kayi hakuri dan Allah</blockquote>
+                        <div class="quote-divider"></div>
+                        <p class="message-note">This was one of the messages that stayed in my memory. Not because of the words alone, but because it showed care, sincerity, and concern. It was a reminder that genuine feelings don't need perfect words — they just need to be real.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MISUNDERSTANDING -->
+    <section class="section" id="misunderstanding">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Chapter Four</span>
+                <h2 class="section-title">A Chapter Of Misunderstanding</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="chapter-flow">
+                <div class="flow-step">
+                    <div class="step-ring"><span class="step-emoji">💝</span></div>
+                    <div class="step-body">
+                        <span class="step-tag">The Intention</span>
+                        <h3>A Gift Planned</h3>
+                        <p>At one point, I wanted to surprise Mubaraka with a gift. I was expecting money from forex trading and asked her sister about things she might like because I wanted the gift to be meaningful.</p>
+                    </div>
+                </div>
+                <div class="flow-connector">
+                    <div class="connector-line"></div>
+                    <div class="connector-dot"></div>
+                    <div class="connector-line"></div>
+                </div>
+                <div class="flow-step">
+                    <div class="step-ring"><span class="step-emoji">😔</span></div>
+                    <div class="step-body">
+                        <span class="step-tag">The Unraveling</span>
+                        <h3>When Plans Fall Apart</h3>
+                        <p>Unfortunately, the conversation reached her before the surprise could happen. The money I expected never arrived, and I was unable to buy the phone I had planned.</p>
+                    </div>
+                </div>
+                <div class="flow-connector">
+                    <div class="connector-line"></div>
+                    <div class="connector-dot"></div>
+                    <div class="connector-line"></div>
+                </div>
+                <div class="flow-step">
+                    <div class="step-ring"><span class="step-emoji">📖</span></div>
+                    <div class="step-body">
+                        <span class="step-tag">The Lesson</span>
+                        <h3>Silence Creates Confusion</h3>
+                        <p>Instead of explaining everything clearly, I remained silent and hoped the situation would solve itself. Looking back, I understand that silence sometimes creates confusion where honesty and communication are needed.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MEETING AGAIN -->
+    <section class="section section-alt" id="meeting">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Chapter Five</span>
+                <h2 class="section-title">Respect Remained</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="meeting-drama">
+                <div class="drama-panel before">
+                    <div class="drama-icon">🍂</div>
+                    <span class="drama-label">After the Silence</span>
+                    <h3>The Distance</h3>
+                    <p>After the misunderstanding, we stopped talking for some time. The distance felt heavy, but I carried the lessons with me.</p>
+                </div>
+                <div class="drama-divider">
+                    <div class="divider-bar"></div>
+                    <div class="divider-star">✦</div>
+                    <div class="divider-bar"></div>
+                </div>
+                <div class="drama-panel after">
+                    <div class="drama-icon">🌸</div>
+                    <span class="drama-label">The Unexpected</span>
+                    <h3>She Spoke First</h3>
+                    <p>Later, when I visited the village, I had already decided that I would not start a conversation. To my surprise, she spoke to me first. She treated me with the same respect she had always shown me.</p>
+                </div>
+            </div>
+            <div class="meeting-reflection-box">
+                <div class="reflection-accent"></div>
+                <p>That moment reminded me that even when relationships change, respect can remain.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- LESSONS -->
+    <section class="section" id="lessons">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Reflections</span>
+                <h2 class="section-title">Lessons Learned</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="lessons-deck">
+                <div class="lesson-card" data-color="coral">
+                    <div class="card-shine"></div>
+                    <div class="lesson-rank">01</div>
+                    <div class="lesson-orb"><span>💬</span></div>
+                    <h3>Explain Good Intentions</h3>
+                    <p>Good intentions should be explained clearly. What remains unsaid can be misunderstood.</p>
+                    <div class="card-glow"></div>
+                </div>
+                <div class="lesson-card" data-color="teal">
+                    <div class="card-shine"></div>
+                    <div class="lesson-rank">02</div>
+                    <div class="lesson-orb"><span>🤝</span></div>
+                    <h3>Communication Matters</h3>
+                    <p>Communication is important. It bridges gaps that silence only widens.</p>
+                    <div class="card-glow"></div>
+                </div>
+                <div class="lesson-card" data-color="rose">
+                    <div class="card-shine"></div>
+                    <div class="lesson-rank">03</div>
+                    <div class="lesson-orb"><span>💛</span></div>
+                    <h3>Respect Endures</h3>
+                    <p>Respect should not disappear after disagreements. It is the foundation that outlasts conflict.</p>
+                    <div class="card-glow"></div>
+                </div>
+                <div class="lesson-card" data-color="emerald">
+                    <div class="card-shine"></div>
+                    <div class="lesson-rank">04</div>
+                    <div class="lesson-orb"><span>🌱</span></div>
+                    <h3>Growth Never Stops</h3>
+                    <p>Personal growth never stops. Every experience, good or difficult, is a step forward.</p>
+                    <div class="card-glow"></div>
+                </div>
+                <div class="lesson-card" data-color="amber">
+                    <div class="card-shine"></div>
+                    <div class="lesson-rank">05</div>
+                    <div class="lesson-orb"><span>📸</span></div>
+                    <h3>Appreciate Memories</h3>
+                    <p>Some memories deserve appreciation, not regret. They shaped who we are today.</p>
+                    <div class="card-glow"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+   
+    <!-- FINAL -->
+    <section class="section final-section" id="final">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Closing Words</span>
+                <h2 class="section-title">Thank You</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="final-stage">
+                <div class="final-heart">💙</div>
+                <div class="final-verses">
+                    <p>Thank you for being part of my story.</p>
+                    <p>Thank you for the memories, the conversations, the lessons, and the moments we shared.</p>
+                    <p>I wish you happiness, success, peace, and everything good life has to offer.</p>
+                </div>
+                <div class="final-divider"></div>
+                <p class="final-line">No matter where life takes us, I will always appreciate this chapter of my journey.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-quote">"Some people become memories. Others become part of our story forever."</div>
+        <div class="footer-credit">Created with respect and gratitude.</div>
+        <div class="footer-heart">♥</div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 15l-6-6-6 6"/></svg>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
